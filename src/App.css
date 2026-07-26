@@ -26,10 +26,10 @@
   display: grid;
   place-items: center;
   border-radius: 14px;
-  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  background: linear-gradient(135deg, #a58ece, #655fda);
   font-size: 24px;
   font-weight: 800;
-  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.25);
+  box-shadow: 0 12px 30px rgba(145, 92, 238, 0.25);
 }
 
 .brand h2 {
@@ -39,7 +39,7 @@
 
 .brand p {
   margin: 3px 0 0;
-  color: #7f8aa3;
+  color: #a9b1c6;
   font-size: 13px;
 }
 
@@ -60,7 +60,7 @@
 .eyebrow {
   display: block;
   margin-bottom: 8px;
-  color: #8b5cf6;
+  color: #623fb4;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 2px;
@@ -96,7 +96,7 @@
 .task-form select:focus,
 .edit-input:focus,
 .edit-select:focus {
-  border-color: #8b5cf6;
+  border-color: #643dc0;
 }
 
 .task-form button {
